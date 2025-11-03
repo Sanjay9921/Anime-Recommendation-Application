@@ -6,11 +6,6 @@
 
 * The `resources/docs/pvl` folder contain the submission checklist and 12-factor principles of our project.
 
-## 🚶 Team Overview
-
-* Jan Waidelich (Billionaire Philanthropist, contact him for free bitcoins)
-* Sanjay Prabhu Kunjibettu (Professional Overthinker)
-
 ## 💼 Project Overview
 
 This project is a middleware-powered application designed to recommend anime based on user preferences. It is inspired by modern web technologies and implements a full-stack solution with a `Django` backend and a `React+VITE` frontend.
